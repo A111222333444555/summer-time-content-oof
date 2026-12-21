@@ -1,6 +1,6 @@
 # OOF content residualization of naturalistic time decoding (SUMMER, DANDI 001616)
 
-Technical report + code/data for: **Out-of-fold content residualization of naturalistic time decoding in human single-neuron recordings**.
+Technical report: **Out-of-fold content residualization of naturalistic time decoding in human single-neuron recordings**.
 
 Author: J Dong (ORCID: 0009-0006-1270-2554)
 
@@ -11,20 +11,20 @@ Author: J Dong (ORCID: 0009-0006-1270-2554)
 - Per-unit time selectivity eta2: .455 -> OOF-residual .294.
 - Cell-type (pyramidal vs interneuron) differences: not robust after firing-rate control.
 
-## Contents
-- `REPORT.md` = main report; figures at root
-- `figures/` fig1, fig2
-- `data/` derived tables + official_numbers.json
-- `scripts/` stage4 + stage5 analysis scripts (also in original names)
-- `08_release_package.md` release notes
+## Contents (repository root)
+- `REPORT.md` — technical report (figures linked from this directory)
+- `fig1_oof_residualization.png`, `fig2_perunit_eta2.png` — report figures
+- `release_bundle.zip` — derived tables (data/), analysis scripts (scripts/), report, figures and release notes (08_release_package.md) with directory structure
 
-## Data
-DANDI 001616 (SUMMER), version 0.260702.0824. Raw NWB files are not redistributed here.
+## Data and code
+DANDI 001616 (SUMMER), version 0.260702.0824. Raw NWB files are not redistributed here. See `08_release_package.md` inside the bundle for reproduction notes.
 
 ## License
-Text/code: MIT for scripts; report/tables CC-BY-4.0.
+Text: CC-BY-4.0; derived tables: CC-BY-4.0; code: MIT.
+
+## Links
+- Zenodo (concept DOI, all versions): https://doi.org/10.5281/zenodo.25489373
+- GitHub: https://github.com/A111222333444555/summer-time-content-oof
 
 ## Status
-Published on Zenodo: https://doi.org/10.5281/zenodo.25489374
-
-Draft technical report; not peer-reviewed.
+Draft technical report; not peer-reviewed. Release: version 4, 2026-12-21.
