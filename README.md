@@ -25,4 +25,6 @@ DANDI 001616 (SUMMER), version 0.260702.0824. Raw NWB files are not redistribute
 Text/code: MIT for scripts; report/tables CC-BY-4.0.
 
 ## Status
-Draft technical report; not peer-reviewed. Links (OSF/Zenodo) to be added.
+Published on Zenodo: https://doi.org/10.5281/zenodo.25489374
+
+Draft technical report; not peer-reviewed.
