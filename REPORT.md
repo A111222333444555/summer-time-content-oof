@@ -84,7 +84,7 @@ Human single-neuron recordings during an 83-minute movie (DANDI 001616, SUMMER; 
 
 ## 5. Reproducibility
 - Derived tables: `data/ses1616_*.csv` (time decode, time perm, content selectivity, content residualization, OOF residualization), `data/cache1616_time/`, `data/cache1616_content_Y/`.
-- Code and report: https://github.com/A111222333444555/summer-time-content-oof ; Zenodo DOI: [pending] ; OSF: not used
+- Code and report: https://github.com/A111222333444555/summer-time-content-oof ; Zenodo DOI: https://doi.org/10.5281/zenodo.25489374
 - Data: DANDI 001616 (v0.260702.0824).
 
 ## References
