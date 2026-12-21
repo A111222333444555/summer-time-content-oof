@@ -40,7 +40,7 @@ Human single-neuron recordings during an 83-minute movie (DANDI 001616, SUMMER; 
 
 ## 3. Results
 
-![Figure 1: time decoding before and after in-sample vs out-of-fold content residualization](figures/fig1_oof_residualization.png)
+![Figure 1: time decoding before and after in-sample vs out-of-fold content residualization](fig1_oof_residualization.png)
 
 *Figure 1. Mean 20-bin time decoding accuracy across 29 SUMMER sessions for raw, controls, in-sample residualization, fixed-alpha OOF and RidgeCV OOF.*
 
@@ -62,7 +62,7 @@ Human single-neuron recordings during an 83-minute movie (DANDI 001616, SUMMER; 
 - Session-level OOF decoding accuracy correlates .40 with mean unit-level OOF eta^2.
 - content selectivity (adj R^2): interneuron .217 vs pyramidal .211 (p=.746; permutation .416) — no cell-type difference. r(time eta^2, content R^2) = .59.
 
-![Figure 2: per-unit time selectivity and cell type](figures/fig2_perunit_eta2.png)
+![Figure 2: per-unit time selectivity and cell type](fig2_perunit_eta2.png)
 
 *Figure 2. Left: per-unit raw time eta2 vs OOF content-residual eta2 (n=1,178 labelled single units). Right: mean OOF residual eta2 by cell type.*
 
@@ -84,7 +84,7 @@ Human single-neuron recordings during an 83-minute movie (DANDI 001616, SUMMER; 
 
 ## 5. Reproducibility
 - Derived tables: `data/ses1616_*.csv` (time decode, time perm, content selectivity, content residualization, OOF residualization), `data/cache1616_time/`, `data/cache1616_content_Y/`.
-- Code and report: https://github.com/A111222333444555/summer-time-content-oof ; Zenodo DOI: https://doi.org/10.5281/zenodo.25489374
+- Code and report: https://github.com/A111222333444555/summer-time-content-oof ; Zenodo (concept DOI, all versions): https://doi.org/10.5281/zenodo.25489373
 - Data: DANDI 001616 (v0.260702.0824).
 
 ## References
